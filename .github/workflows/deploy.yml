@@ -3,7 +3,7 @@ name: Deploy Portfolio
 on:
   push:
     branches:
-      - main
+      # Production is deployed by Dokploy.
       - staging
 
 permissions:
