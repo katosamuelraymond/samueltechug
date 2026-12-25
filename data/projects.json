@@ -1,5 +1,201 @@
 [
   {
+    "title": "SchoolOS",
+    "slug": "schoolos",
+    "subtitle": "Multi-tenant school management",
+    "description": "I built the web interface and API for school administration, competency-based assessments, and report cards. Each school has its own workspace and role-based access.",
+    "category": "Enterprise Systems",
+    "featured": true,
+    "highlights": [
+      "School portals and an administrative dashboard backed by a documented REST API",
+      "Tenant data isolation and granular access controls",
+      "Versioned report cards and assessment workflows with background processing"
+    ],
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "TanStack Query",
+      "React Hook Form",
+      "Zod",
+      "Tiptap",
+      "NestJS",
+      "Swagger",
+      "PostgreSQL",
+      "Prisma",
+      "Redis",
+      "BullMQ",
+      "AWS S3 SDK",
+      "JWT",
+      "Argon2",
+      "Docker Compose",
+      "Traefik",
+      "GitHub Actions",
+      "Turborepo",
+      "Jest",
+      "Supertest",
+      "Playwright"
+    ],
+    "tags": [
+      "Next.js",
+      "NestJS",
+      "PostgreSQL"
+    ],
+    "live": "https://schoolos.conquerer.org"
+  },
+  {
+    "title": "Tica Property Management ERP",
+    "slug": "tica-property-management",
+    "subtitle": "Billing, payments, and owner reporting",
+    "description": "I built backend services that track rent billing, arrears, payment allocation, and verified owner statements, with an audit history for financial records.",
+    "category": "Enterprise Systems",
+    "highlights": [
+      "Scheduled monthly billing and arrears tracking",
+      "Payment allocation and verified owner statements",
+      "Container deployments with Nginx and GitHub Actions"
+    ],
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "Zustand",
+      "NestJS",
+      "PostgreSQL",
+      "Prisma",
+      "Passport",
+      "JWT",
+      "Nodemailer",
+      "Docker Compose",
+      "Nginx",
+      "GitHub Actions",
+      "Jest",
+      "Supertest"
+    ],
+    "tags": [
+      "NestJS",
+      "PostgreSQL",
+      "Docker"
+    ]
+  },
+  {
+    "title": "Insurance Finance and HR",
+    "slug": "insurance-finance-hr",
+    "subtitle": "Internal finance and payroll",
+    "description": "I supported the development and maintenance of internal accounting and HR systems used for reporting, data validation, and access administration.",
+    "category": "Enterprise Systems",
+    "highlights": [
+      "Operational and claims reporting",
+      "User access and validation for internal workflows"
+    ],
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "MySQL",
+      "mysql2",
+      "JWT",
+      "bcryptjs",
+      "Zod",
+      "jsPDF",
+      "JsBarcode",
+      "PHP",
+      "PHPMailer",
+      "Docker Compose",
+      "GitHub Actions"
+    ],
+    "tags": [
+      "Next.js",
+      "PHP",
+      "MySQL"
+    ]
+  },
+  {
+    "title": "Gold S&L",
+    "slug": "gold-snl",
+    "subtitle": "Savings and loans on mobile",
+    "description": "A cross-platform savings and loan management system with a Flutter mobile app and a Laravel API.",
+    "category": "Mobile App",
+    "tech": [
+      "Flutter",
+      "Dart",
+      "Provider",
+      "SharedPreferences",
+      "PHP",
+      "Laravel",
+      "Laravel Sanctum",
+      "MySQL",
+      "SQLite",
+      "Docker",
+      "PHPUnit",
+      "Flutter Test"
+    ],
+    "tags": [
+      "Flutter",
+      "Laravel"
+    ]
+  },
+  {
+    "title": "Offline Distribution ERP",
+    "slug": "offline-distribution-erp",
+    "subtitle": "Accounting, inventory, and distribution",
+    "description": "An offline distribution system that brings double-entry accounting, FIFO inventory, and delivery workflows into one application.",
+    "category": "Enterprise Systems",
+    "highlights": [
+      "Double-entry accounting flows",
+      "FIFO inventory tracking",
+      "Distribution workflows designed for offline operation"
+    ],
+    "tech": [
+      "PHP 8",
+      "MySQL",
+      "InnoDB",
+      "SQL"
+    ],
+    "tags": [
+      "PHP",
+      "MySQL"
+    ]
+  },
+  {
+    "title": "Event Accreditation and Registration",
+    "slug": "event-accreditation-registration",
+    "subtitle": "Event registration and attendance",
+    "description": "I helped improve accreditation, registration, and attendance workflows, alongside user access and day-to-day support for the events team.",
+    "category": "Full-Stack Web",
+    "highlights": [
+      "Accreditation and registration workflows",
+      "Attendance tracking and QR workflows",
+      "Spreadsheet exports and email notifications"
+    ],
+    "tech": [
+      "Next.js",
+      "React",
+      "TypeScript",
+      "Tailwind CSS",
+      "shadcn/ui",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Prisma",
+      "Auth.js",
+      "Zod",
+      "QR codes",
+      "ExcelJS",
+      "Google APIs",
+      "Web Push",
+      "Resend",
+      "Docker Compose",
+      "GitHub Actions"
+    ],
+    "tags": [
+      "Next.js",
+      "PostgreSQL",
+      "Prisma"
+    ]
+  },
+  {
     "title": "Creative Cube",
     "subtitle": "Full-Stack SaaS E-Commerce Platform",
     "description": "Architected a production-ready SaaS furniture e-commerce platform with server-component architecture, structured Prisma database migrations, Cloudinary media management, and automated CI/CD deployment.",
@@ -13,12 +209,16 @@
     ],
     "tech": [
       "Next.js",
+      "React",
       "TypeScript",
+      "Tailwind CSS",
       "Prisma",
       "PostgreSQL",
       "Cloudinary",
-      "Tailwind CSS",
-      "Docker"
+      "Zod",
+      "JWT",
+      "Docker Compose",
+      "GitHub Actions"
     ],
     "tags": [
       "Next.js",
@@ -41,19 +241,29 @@
       "Interactive React sales terminal with offline barcode scanning"
     ],
     "tech": [
-      "Laravel",
       "React",
+      "Vite",
+      "Tailwind CSS",
+      "TanStack Query",
+      "Zustand",
+      "IndexedDB",
+      "Workbox",
+      "Laravel",
       "MySQL",
-      "Laravel Sanctum",
+      "Sanctum",
       "Spatie Permissions",
-      "Docker"
+      "Echo/Pusher",
+      "Docker Compose",
+      "Nginx",
+      "GitHub Actions",
+      "Playwright",
+      "PHPUnit"
     ],
     "tags": [
       "Laravel",
       "React",
       "Docker"
     ],
-    "github": "https://github.com/katosamuelraymond/POS_SYSTEM",
     "live": "https://pos-staging.conquerer.org"
   },
   {
@@ -63,10 +273,9 @@
     "category": "Mobile App",
     "featured": true,
     "highlights": [
-      "Offline-first local caching engine built with Hive",
-      "Background data synchronization when network connectivity restores",
-      "Multilingual UI optimized for low-end Android smartphones",
-      "Transparent pricing index across Ugandan agricultural districts"
+      "Offline-first local storage with Hive",
+      "Separate farmer, buyer and transporter workflows",
+      "Produce listings, orders and pickup-to-delivery tracking"
     ],
     "tech": [
       "Flutter",
@@ -87,10 +296,9 @@
     "category": "Mobile App",
     "featured": true,
     "highlights": [
-      "Real-time reactive state management with Flutter & Supabase",
-      "Visual spending breakdowns and interactive monthly analytics charts",
-      "Biometric app lock and encrypted local vault",
-      "Multi-currency support and automated recurring transaction alerts"
+      "Income and expense tracking",
+      "Budgets and visual reports",
+      "Supabase authentication, per-user data isolation, and real-time sync"
     ],
     "tech": [
       "Flutter",
@@ -232,7 +440,6 @@
       "Laravel",
       "React"
     ],
-    "github": "https://github.com/katosamuelraymond/zilawebsite",
     "live": "https://zimltd.com"
   },
   {

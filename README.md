@@ -34,3 +34,9 @@ You can check out [the Next.js GitHub repository](https://github.com/vercel/next
 The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
 
 Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+
+## Project catalogue
+
+The home page combines the case studies in `data/projects.json` with public repositories owned by `katosamuelraymond`. New repositories appear after the GitHub cache refreshes, approximately once an hour while the site is visited. Public project pages use the description, language, topics, homepage and README from GitHub.
+
+Use the GitHub topic `portfolio-hide` to exclude a repository from automatic publication. Forks, template repositories, archived repositories and GitHub Skills exercises are excluded. Private case studies are edited in `data/projects.json`; the catalogue uses the public GitHub API and has no access to private READMEs.

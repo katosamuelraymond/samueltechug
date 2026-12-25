@@ -5,7 +5,8 @@ import About from "./components/About";
 import Services from "./components/Services";
 import Skills from "./components/Skills";
 import Experience from "./components/Experience";
-import Projects from "./components/Projects";
+import Projects from './components/Projects';
+import { getPortfolioProjects } from '@/data/github-projects';
 import Testimonials from "./components/Testimonials";
 import Contact from "./components/Contact";
 import Footer from "./components/Footer";
@@ -33,7 +34,8 @@ const jsonLd = {
   ],
 };
 
-export default function Home() {
+export default async function Home() {
+  const projects = await getPortfolioProjects();
   return (
     <>
       <script
@@ -44,11 +46,11 @@ export default function Home() {
       <main>
         <Hero />
         <TechMarquee />
+        <Projects {...projects} />
         <About />
         <Services />
         <Skills />
         <Experience />
-        <Projects />
         <Testimonials />
         <Contact />
       </main>

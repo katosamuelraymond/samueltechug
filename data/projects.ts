@@ -4,7 +4,9 @@ export type Project = {
   description: string;
   tech: string[];
   tags: string[];
-  github: string;
+  github?: string;
+  slug?: string;
+  updatedAt?: string;
   live?: string;
   image?: string;
   category?: string;
